@@ -2,7 +2,7 @@
 
 A responsive, pixel-accurate landing page built with **pure HTML5 and CSS3**, converted directly from a Figma design (`FIGMA.fig`) for desktop (`1440px`), tablet (`768px`), and mobile (`375px`) viewports.
 
-** LINK: 
+** LINK: https://analyst-compliance-landing-page.netlify.app/
 
 ## Features
 
